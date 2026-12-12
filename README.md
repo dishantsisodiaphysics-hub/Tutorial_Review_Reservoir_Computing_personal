@@ -1,10 +1,11 @@
 # Reservoir as a Dynamical System: A Tutorial Review
+> **Note:** This repository is a personal mirror of the official repository maintained by the **Complex Systems Lab**. The code implementation was developed by me as a part of my doctoral research at the lab. The official repository is available at:
+>
+> https://github.com/complex-systems-lab/Tutorial_Review_Reservoir_Computing
 
 This repository contains the Python code and Jupyter notebooks supplementing the review article:
 **Reservoir as a dynamical system: a tutorial review**  
 *https://doi.org/10.1140/epjb/s10051-026-01301-4*
-
-Contact person: Sarika Jalan (sarikajalan9@gmail.com)
 
 Note: If you are using any of the above codes, please cite doi: https://doi.org/10.1140/epjb/s10051-026-01301-4
 
